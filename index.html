@@ -1,0 +1,284 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SpendWise - Smart Personal Finance and Expense Management System">
+    <title>SpendWise | Smart Finance Management</title><style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #10152B;
+        color: #F8FAFC;
+        line-height: 1.6;
+    }
+
+    header {
+        padding: 22px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #151B35;
+    }
+
+    .logo {
+        font-size: 27px;
+        font-weight: bold;
+        color: #A78BFA;
+    }
+
+    nav a {
+        color: #A5B4CC;
+        text-decoration: none;
+        margin-left: 22px;
+    }
+
+    nav a:hover {
+        color: #38BDF8;
+    }
+
+    .hero {
+        min-height: 75vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 60px 20px;
+        background:
+            radial-gradient(circle at top left, #39236b, transparent 40%),
+            radial-gradient(circle at bottom right, #123d62, transparent 40%);
+    }
+
+    .hero h1 {
+        font-size: clamp(40px, 7vw, 68px);
+        margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+        color: #A78BFA;
+    }
+
+    .hero p {
+        max-width: 650px;
+        color: #A5B4CC;
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 13px 27px;
+        background: linear-gradient(120deg, #8B5CF6, #38BDF8);
+        color: white;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 25px #8B5CF655;
+    }
+
+    section {
+        padding: 65px 8%;
+    }
+
+    .section-title {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 35px;
+    }
+
+    .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 22px;
+    }
+
+    .feature-card {
+        background: #1C2545;
+        padding: 27px;
+        border: 1px solid #354263;
+        border-radius: 16px;
+        transition: 0.3s;
+    }
+
+    .feature-card:hover {
+        transform: translateY(-7px);
+        background: #242E50;
+        border-color: #8B5CF6;
+    }
+
+    .feature-card .emoji {
+        font-size: 35px;
+        margin-bottom: 15px;
+    }
+
+    .feature-card h3 {
+        margin-bottom: 10px;
+    }
+
+    .feature-card p {
+        color: #A5B4CC;
+    }
+
+    .tech {
+        text-align: center;
+        background: #151B35;
+    }
+
+    .tech-list {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 13px;
+    }
+
+    .tech-list span {
+        background: #242E50;
+        color: #38BDF8;
+        padding: 12px 22px;
+        border-radius: 30px;
+        border: 1px solid #354263;
+    }
+
+    .about {
+        text-align: center;
+        max-width: 850px;
+        margin: auto;
+    }
+
+    .about p {
+        color: #A5B4CC;
+        font-size: 17px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        background: #151B35;
+        color: #A5B4CC;
+    }
+
+    @media(max-width: 600px) {
+        header {
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        nav a {
+            margin: 0 7px;
+        }
+
+        section {
+            padding: 45px 6%;
+        }
+    }
+</style>
+
+</head><body><header>
+    <div class="logo">💜 SpendWise</div><nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+    <a href="#technologies">Tech</a>
+</nav>
+
+</header><main>
+    <section class="hero" id="home">
+        <h1>Manage Money.<br><span>Live Smarter.</span></h1>    <p>
+        SpendWise is a smart personal finance management
+        application that helps you track income, manage
+        expenses, plan budgets and monitor savings goals.
+    </p>
+
+    <a class="btn"
+       href="https://github.com/YOUR-USERNAME/spendwise-finance-manager">
+        Explore Project →
+    </a>
+</section>
+
+<section id="features">
+    <h2 class="section-title">✨ Powerful Features</h2>
+
+    <div class="features">
+
+        <div class="feature-card">
+            <div class="emoji">📊</div>
+            <h3>Smart Dashboard</h3>
+            <p>View your financial summaries and insights in one place.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="emoji">💸</div>
+            <h3>Expense Tracking</h3>
+            <p>Record and organize your daily financial transactions.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="emoji">🎯</div>
+            <h3>Budget Planning</h3>
+            <p>Set budgets and monitor your spending progress.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="emoji">💰</div>
+            <h3>Savings Goals</h3>
+            <p>Track your savings targets and financial progress.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="emoji">📈</div>
+            <h3>Financial Analytics</h3>
+            <p>Understand your spending patterns through visual charts.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="emoji">🔐</div>
+            <h3>Secure Login</h3>
+            <p>Manage your personal financial information with user authentication.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="tech" id="technologies">
+    <h2 class="section-title">🛠️ Technologies</h2>
+
+    <div class="tech-list">
+        <span>Python</span>
+        <span>Django</span>
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>Bootstrap</span>
+        <span>Chart.js</span>
+        <span>SQLite</span>
+    </div>
+</section>
+
+<section id="about">
+    <div class="about">
+        <h2 class="section-title">About SpendWise</h2>
+
+        <p>
+            SpendWise aims to simplify personal finance management
+            through a modern, user-friendly and colourful interface.
+            It brings income tracking, expense management, budgeting
+            and financial insights together in one application.
+        </p>
+    </div>
+</section>
+
+</main><footer>
+    <p>💜 SpendWise | Smart Personal Finance Management</p>
+    <p>Built with Python & Django</p>
+</footer></body>
+</html>
